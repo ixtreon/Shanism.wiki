@@ -8,7 +8,7 @@ ShanoRpg is a highly extendable top-down 2D RPG game and a platform. It is writt
    - [Engine]
    - [Network]
    - [Client]
- * [Custom Scenarios]
+ * [Custom Scenarios](scenario)
    - The [ScenarioTemplate]. 
    - [Samples]
  * [Future Plans]
