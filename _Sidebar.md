@@ -3,7 +3,6 @@
  * Network
  * Client
 * [[Custom Scenarios|scenario]]
- + [[Summary|scenario-summary]]
  + [[Map|scenario-map]]
  + [[Assets|scenario-assets]]
     - [[textures|scenario-textures]]
