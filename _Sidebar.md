@@ -1,22 +1,22 @@
-* [ShanoRpg](index)
+* [[ShanoRpg|home]]
  * Engine
  * Network
  * Client
-* [Custom Scenarios](scenario)
- + summary
- + map
- + assets
+* [[Custom Scenarios|scenario]]
+ + [[Summary|scenario-summary]]
+ + [[Map|scenario-map]]
+ + [[Assets|scenario-assets]]
     - files
     - textures
     - animations
     - models
- + code
+ + [[Code|scenario-code]]
     - GameObjects
     - Abilities
     - Buffs
     - Orders
     - Behaviours
  + ScenarioTemplate
-* Roadmap
- + 0.1
+* [[Roadmap|roadmap]]
+ + Released
  + Future
