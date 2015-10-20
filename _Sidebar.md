@@ -6,16 +6,15 @@
  + [[Summary|scenario-summary]]
  + [[Map|scenario-map]]
  + [[Assets|scenario-assets]]
-    - files
-    - textures
-    - animations
-    - models
+    - [[textures|scenario-textures]]
+    - [[animations|scenario-animations]]
+    - [[models|scenario-models]]
  + [[Code|scenario-code]]
-    - GameObjects
-    - Abilities
-    - Buffs
-    - Orders
-    - Behaviours
+    - [[GameObjects|scenario-code-gameobjects]]
+    - [[Abilities|scenario-code-abilities]]
+    - [[Buffs|scenario-code-buffs]]
+    - [[Orders|scenario-code-orders]]
+    - [[Behaviours|scenario-code-behaviours]]
  + ScenarioTemplate
 * [[Roadmap|roadmap]]
  + Released
