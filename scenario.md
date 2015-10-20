@@ -1,7 +1,7 @@
 ## Scenarios
 A scenario can be anything between a simple modification of an existing map to a shanistic, wild journey in a retardedly simple 2D world. 
 
-### Metadata
+### scenario.json
 Each scenario is identified by a single `scenario.json` file placed in the root scenario directory. This file contains information such as the scenario name, description, [[map definition|scenario-map]] and a listing of the [[textures|scenario-textures]] and [[models|scenario-models]] used by it. 
 
 ### Code
