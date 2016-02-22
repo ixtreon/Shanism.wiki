@@ -1,0 +1,1 @@
+The scenario assets section 
