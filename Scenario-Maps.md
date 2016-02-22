@@ -1,5 +1,3 @@
-## Scenario Maps
-
 The map of a scenario can be either _fixed_ (of finite size) or _procedural_ (of _almost_ infinite size). 
 
 Maps consist of two layers - terrain and objects. Each scenario defines the starting terrain grid, as well as the initial objects to be placed on the map. 
