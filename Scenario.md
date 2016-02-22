@@ -1,4 +1,3 @@
-## Scenarios
 A scenario can be anything between a simple modification of an existing map to a shanistic, wild journey in a retardedly simplistic 2D world. At its core each scenario consists of a basic configuration along with a number of source files that specify the objects and scripts in the game. 
 
 ### Configuration
