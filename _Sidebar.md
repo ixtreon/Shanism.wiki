@@ -13,7 +13,7 @@
  * [[Client|]]
 * [[Custom Scenarios|scenario]]
  + [[Map|Scenario Map]]
- + [[Assets|Assets]]
+ + [[Assets|Scenario Assets]]
     - [[Textures|Scenario Textures]]
     - [[Animations|Scenario Animations]]
  + [[Scripts|Scenario Scripts]]
