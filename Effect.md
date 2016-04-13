@@ -1,0 +1,1 @@
+Effects are the simplest of game objects in the game, having no in-game collision. As a type of entity an effect can be directly placed on the map. Effects can also be attached to another entity, thus sticking on it. 
