@@ -1,5 +1,14 @@
 * [[ShanoRpg|home]]
- * Engine
+ * [[Engine|game]]
+    + [[Object|game/objects]]
+       - [[Effects|game/entity/effect]]
+       - [[Doodads|game/entity/effect]]
+       - [[Units|game/unit]]
+          - [[Abilities|game/unit/ability]]
+          - [[Buffs|game/unit/buff]]
+          - [[Orders|game/unit/order]]
+          - [[Behaviours|game/unit/behaviour]]
+       - [[Heroes|game/hero]]
  * Network
  * Client
 * [[Custom Scenarios|scenario]]
@@ -10,14 +19,6 @@
     - [[Models|scenario-models]]
  + [[Scripts|scenario-scripts]]
  + [[Objects|scenario-objects]]
-    - [[Effects|scenario-obj-effects]]
-    - [[Doodads|scenario-obj-doodads]]
-    - [[Units|scenario-obj-units]]
-    - [[Heroes|scenario-obj-heroes]]
-    - [[Abilities|scenario-obj-abilities]]
-    - [[Buffs|scenario-obj-buffs]]
-    - [[Orders|scenario-obj-orders]]
-    - [[Behaviours|scenario-obj-behaviours]]
  + ScenarioTemplate
 * [[Roadmap|roadmap]]
  + Released
