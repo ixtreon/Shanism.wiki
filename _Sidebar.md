@@ -1,6 +1,6 @@
 * [[ShanoRpg|home]]
  * [[Engine|game]]
-    + [[Object|objects]]
+    + [[Objects|object]]
        - [[Effects|effect]]
        - [[Doodads|doodad]]
        - [[Units|unit]]
