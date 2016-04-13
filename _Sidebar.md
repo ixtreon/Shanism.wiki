@@ -8,18 +8,19 @@
           - [[Buffs|buff]]
           - [[Orders|order]]
           - [[Behaviours|behaviour]]
-       - [[Heroes|game/hero]]
- * Network
- * Client
+       - [[Heroes|hero]]
+ * [[Network|]]
+ * [[Client|]]
 * [[Custom Scenarios|scenario]]
  + [[Map|Scenario Map]]
- + [[Assets|scenario-assets]]
-    - [[Textures|scenario-textures]]
-    - [[Animations|scenario-animations]]
-    - [[Models|scenario-models]]
- + [[Scripts|scenario-scripts]]
- + [[Objects|scenario-objects]]
- + ScenarioTemplate
+ + [[Assets|Assets]]
+    - [[Textures|Textures]]
+    - [[Animations|Animations]]
+ + [[Scripts|Scripts]]
+ + [[Objects|Objects]]
+    - [[Props|Scenario Props]]
+    - [[Custom Objects|Scenario Custom Objects]]
+ + [[ScenarioTemplate|Scenario Template]]
 * [[Roadmap|roadmap]]
- + Released
- + Future
+ + [[Released|]]
+ + [[Future|]]
