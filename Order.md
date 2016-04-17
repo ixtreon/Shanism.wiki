@@ -1,0 +1,1 @@
+Each [[unit|Unit]] in the game is associated with the order it is currently following. The followed order is usually determined by the unit's current [[behaviour|Behaviour]], but units can also be issued custom orders (e.g. from inside scripts). At every frame the [[game engine|Engine]] processes the current order of each unit and [..]
