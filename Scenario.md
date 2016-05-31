@@ -4,4 +4,4 @@ A scenario can be anything between a simple modification of an existing map to a
 Each scenario is identified by a single `scenario.json` file placed in the root scenario directory. This file contains information such as the scenario name and description, the [[map definition|Scenario Map]] and the [[list of assets|scenario-assets]] used with it. 
 
 ### Code
-Scenarios can (and should!) also contain a bunch of C# source code files, most broadly categorized into [[in-game objects|object]] and [[custom scripts|scenario-scripts]] controlling the game flow. The idea is to be able to recreate a wide array of a typical RPG scenario with relatively little effort. 
+Scenarios can (and should!) also contain a bunch of C# source code files, most broadly categorized into [[in-game objects|scenario-object]] and [[custom scripts|scenario-script]] controlling the game flow. The idea is to be able to recreate a wide array of a typical RPG scenario with relatively little effort. 
