@@ -3,3 +3,5 @@ Doodads are any long-lived inanimate objects in the shano world. Similarly to [[
 Doodads are good for representing game props such as trees, stones, walls, bushes and others. 
 
 Formally a doodad is any object that inherits from `ShanoRpg.Game.Objects.Doodad`. 
+
+Doodads do not have any update logic by default. 
