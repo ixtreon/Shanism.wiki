@@ -34,7 +34,7 @@ Operating on individual units, these systems affect the state of their owner. As
   Allows units to cast abilities, tracks a unit's casting progress, and updates the state (e.g. cooldown) of its abilities. 
 
 ## Behaviour
-  Allows units to react to in-game events. Built around a subsumption architecture at its core. Used to implement AI for all non-playable units. 
+  Allows units to react to in-game events. Built around a [subsumption architecture](https://en.wikipedia.org/wiki/Subsumption_architecture) at its core. Used to implement AI for all non-playable units. 
 
 ## Buff
   Keeps units' buffs, their application and expiration
