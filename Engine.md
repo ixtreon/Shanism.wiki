@@ -7,6 +7,8 @@ The ShanoRPG engine is built around a standard game loop that is run on a separa
 
 # Game Systems
 
+Game systems are run sequentially with each game tick. 
+
 ## Map
 
 The mapping system is overly complex. 
@@ -25,4 +27,22 @@ Not to be confused with the [[Network]] project, this module updates the engine'
 
 # Unit Systems
 
-[TODO]
+Operating on individual units, these systems affect the state of their owner. As such multiple instances with different owners are allowed to run in parallel. In the engine this is achieved by concurrently updating all map bins. 
+
+* Ability
+  Allows units to cast abilities, tracks a unit's casting progress, and updates the state (e.g. cooldown) of its abilities. 
+* Behaviour
+  Allows units to exhibit different behaviours, the central one having a subsumption-like architecture. Used to implement the AI for non-playable units. 
+* Buff
+  Keeps units' buffs, their application and expiration
+* Stats
+  Update units' stats from buffs and other stats' values. 
+* Orders
+  Updates the current order of an unit. 
+* Range
+  Keeps track of the _range events_ of a unit to notify it of nearby objects. 
+* Vision
+  Registers a _range event_ which keeps track of the objects around a given unit. 
+* Movement
+  Handles running around (rather than teleporting) in the world. Could probably be part of the orders system. 
+
