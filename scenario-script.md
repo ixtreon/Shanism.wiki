@@ -1,0 +1,1 @@
+User scripts react to various game events to allow the introduction of custom logic by the scenario's creator. 
