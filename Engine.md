@@ -29,20 +29,28 @@ Not to be confused with the [[Network]] project, this module updates the engine'
 
 Operating on individual units, these systems affect the state of their owner. As such multiple instances with different owners are allowed to run in parallel. In the engine this is achieved by concurrently updating all map bins. 
 
-* Ability
+## Ability
+
   Allows units to cast abilities, tracks a unit's casting progress, and updates the state (e.g. cooldown) of its abilities. 
-* Behaviour
-  Allows units to exhibit different behaviours, the central one having a subsumption-like architecture. Used to implement the AI for non-playable units. 
-* Buff
+
+## Behaviour
+  Allows units to react to in-game events. Built around a subsumption architecture at its core. Used to implement AI for all non-playable units. 
+
+## Buff
   Keeps units' buffs, their application and expiration
-* Stats
+
+## Stats
   Update units' stats from buffs and other stats' values. 
-* Orders
+
+## Orders
   Updates the current order of an unit. 
-* Range
+
+## Range
   Keeps track of the _range events_ of a unit to notify it of nearby objects. 
-* Vision
+
+## Vision
   Registers a _range event_ which keeps track of the objects around a given unit. 
-* Movement
+
+## Movement
   Handles running around (rather than teleporting) in the world. Could probably be part of the orders system. 
 
