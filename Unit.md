@@ -6,7 +6,7 @@ The update logic of the `Unit` class is structured into a number of _UnitSystems
 
 ## Unit Systems
 
-Operating on individual units, these systems' update logic affects only their owner's state. As such multiple instances with different owners are allowed to run in parallel. In the engine this is achieved by concurrently updating all map bins. 
+Operating on individual units, these systems' update logic affects only their owner's state. As such multiple instances with different owners are allowed to run in parallel. In the [[engine]] this is achieved by concurrently updating all map bins. 
 
 ### Ability
 
@@ -16,7 +16,7 @@ Operating on individual units, these systems' update logic affects only their ow
   Defines an active [[behaviour]] for each unit, which governs the way it acts in the game world. The output of a behaviour is a single order to be followed by the unit. Built around a [subsumption architecture](https://en.wikipedia.org/wiki/Subsumption_architecture) at its core. Used to implement AI for all non-playable units. 
 
 ### Buff
-  Keeps units' [[buffs|buff], their application, effects and expiration
+  Keeps units' [[buffs|buff]], their application, effects and expiration
 
 ### Stats
   Updates units' [[stats]] from buffs and other stats' values. 
