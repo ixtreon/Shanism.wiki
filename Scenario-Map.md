@@ -1,12 +1,11 @@
-This section describes a part of a custom scenario's configuration
+This section describes the type and content of the scenario map at startup. It is saved alongside the remainder of the [[scenario config]] in the `scenario.json` file. 
 
-# Size
-The map of a scenario can be either _fixed_ (of finite size) or _procedural_ (of practically infinite size). 
+There are two main types of maps: fixed (finite) and procedural (infinite). 
 
-# Layers
-Maps consist of two layers - terrain and objects. Each scenario defines the starting terrain grid, as well as the initial objects to be placed on the map. 
+For fixed maps, the config lists the starting terrain and objects. The terrain comes in the form of a 2D array of the integral values of the `TerrainType` enum. The objects are specified as a list of `ObjectConstructor` instances which specify the type and custom properties of the entities created on game start. Both of these lists can be directly modified from inside the [[ShanoEditor|editor]]. 
 
-# Creation
-When creating _fixed maps_ both the terrain and objects are saved in the scenario configuration and can be directly modified from inside the [[ShanoEditor|editor]]. 
+Whatever the type of the map, one can write various [[scripts|scenario-scripts]] that modify all aspects of the game map. For example, randomized forest-type maps can be generated on map startup (or in the case of procedural maps, as soon as a map chunk is revealed [TODO]) by using noise primitives [TODO] entirely within scripts. 
 
-In the case of _procedural maps_ the scenario should provide callbacks that generate the terrain and/or units for each map chunk given its id. There is an existing, not fully integrated pipeline that uses a [[coherent noise library|https://github.com/rthome/SharpNoise]] to generate weird-looking "random" maps. 
+# Properties
+
+
