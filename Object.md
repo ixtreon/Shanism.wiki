@@ -6,7 +6,7 @@ Entities are the kind of concrete _game objects_ that exist (live) in the game w
 
 ### Other Objects
 
- * [[_Abilities_|ability]] allow units to perform any in-game action except moving. 
+ * [[Abilities|ability]] allow units to perform in-game actions. 
  * [[Buffs|buff]] are temporary or semi-permanent effects that modify the attributes of an [[unit|unit]].  
  * [[Orders|order]] describe the current action of an unit. 
  * [[Behaviours|behaviour]] govern the use of abilities by non-playable characters.
