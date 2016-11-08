@@ -1,13 +1,15 @@
-# Welcome to the ShanoRPG wiki!
+# Welcome to the Shanism wiki!
 
-ShanoRpg is a highly extendable top-down 2D RPG platform. It is written in C# and all of the scripting is done in C#, too, by (ab)using the powers of the [Roslyn](https://github.com/dotnet/roslyn) compiler. 
+Shanism is a highly extendable top-down 2D RPG platform. It is intended as a tool for learning programming in a "serious" (sic) language such as C#. It exposes an API which allows you to build different kinds of games such as single- or multi-player RPGs, battle arenas, or even arcade games. 
+
+It is written in C# and all of the scripting is done in C#, too, by (ab)using the powers of the [Roslyn](https://github.com/dotnet/roslyn) compiler. 
 
 ### Overview
 
-The game consists of three main projects - the Launcher, the Editor and the (dedicated) Server. 
+The game consists of three main projects - the Client, the Editor and the (dedicated) Server. 
 
-Under the hood the main game uses a standard client-server architecture with some code common to both parts - respectively the `Client`, `Server` and `IO` projects in the `Game` folder. In the same folder you can also find the `Local` project which serves as a glue for playing single-player games, and the `Network` project which contains the network management and translation layer. 
+Under the hood the main game uses a standard client-server architecture with some code common to both parts - respectively the `Client`, `Engine` and `Common` projects in the `Game` folder. In the same folder you can also find the `Network` project which contains the network translation layer. 
 
 ### Third-Party Libraries
 
-The game uses a number of 3rd party libraries which are situated in the `lib` folder. This includes the logging library (IxLog) and a serializer for dynamic types (IxSerializer). 
+The game uses a number of helper libraries, situated in the `lib` folder. This includes a custom logging library (IxLog) and a number of third-party libraries such as `MGWinFormsControls` which is used to integrate MonoGame with the WinForms (!!) based Editor. 
