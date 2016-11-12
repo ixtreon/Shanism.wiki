@@ -1,4 +1,4 @@
-* [[ShanoRpg|home]]
+* [[Shanism|home]]
  + [[Engine|engine]]
     - [[Objects|object]]
        + Entities
